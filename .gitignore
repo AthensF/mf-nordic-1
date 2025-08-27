@@ -1,0 +1,18 @@
+# Build artifacts and temporary files
+*.o
+*.so
+*.dylib
+*.exe
+build/
+dist/
+*.log
+
+# IDE files
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db

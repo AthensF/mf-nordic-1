@@ -1,0 +1,6 @@
+[submodule "interrupt"]
+	path = interrupt
+	url = https://github.com/memfault/interrupt.git
+[submodule "renode"]
+	path = renode
+	url = https://github.com/renode/renode.git
